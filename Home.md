@@ -1,6 +1,6 @@
 # RentMe Application Product Wiki
 
-_This product serves as an application to the furniture rental store, RentMe. Administrators will be able to oversee transactions, employees,  and get statistics. Employees will be able to process transactions and enroll customers as members._
+_This product serves as an application to the furniture rental store, RentMe. Administrators will be able to oversee transactions, employees, and receive sale statistics. Employees will be able to process transactions and enroll customers as members._
 
 ***
 
