@@ -1,1 +1,11 @@
-Welcome to the RentMe wiki!
+# RentMe Application Product Wiki
+
+_This product serves as an application to the furniture rental store, RentMe. Administrators will be able to oversee transactions, employees,  and get statistics. Employees will be able to process transactions and enroll customers as members._
+
+***
+
+
+### Group 3 is: 
+* Brandon Drick (Scrum Master) - 		bd00051@my.westga.edu
+* Bharti Yadav (Repository Manager) - 	        byadav1@my.westga.edu
+* Chijioke Amaefuna (Product Owner) - 	        ca00077@my.westga.edu
