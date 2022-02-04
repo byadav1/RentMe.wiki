@@ -5,7 +5,9 @@ _This product serves as an application to the furniture rental store, RentMe. Ad
 ***
 
 
-### Group 3 is: 
+Group number --> cs6232-g3
+
+Project Team members are as follows: 
 * Brandon Drick (Scrum Master) - 		bd00051@my.westga.edu
 * Bharti Yadav (Repository Manager) - 	        byadav1@my.westga.edu
 * Chijioke Amaefuna (Product Owner) - 	        ca00077@my.westga.edu
