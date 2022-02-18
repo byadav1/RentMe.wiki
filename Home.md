@@ -15,4 +15,4 @@ Project Team members are as follows:
 Credits: 
 * Product Backlog by Brandon Drick and Bharti Yadav
 * Initial Mockups by Brandon Drick, Bharti Yadav, and Chijioke Amaefuna
-* Database Entity-Relationship-Diagram by Chijioke Amaefuna
+* RentMe DB Entity-Relationship-Diagram by Chijioke Amaefuna
