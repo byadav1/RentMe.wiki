@@ -13,6 +13,6 @@ Project Team members are as follows:
 * Chijioke Amaefuna (Product Owner) - 	        ca00077@my.westga.edu
 
 Credits: 
-* Product Backlog authored by Brandon Drick and Bharti Yadav
-* Initial Mockups authored by Brandon Drick, Bharti Yadav, and Chijioke Amaefuna
-* ERD authored by Chijioke Amaefuna
+* Product Backlog by Brandon Drick and Bharti Yadav
+* Initial Mockups by Brandon Drick, Bharti Yadav, and Chijioke Amaefuna
+* ERD by Chijioke Amaefuna
