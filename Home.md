@@ -11,3 +11,8 @@ Project Team members are as follows:
 * Brandon Drick (Scrum Master) - 		bd00051@my.westga.edu
 * Bharti Yadav (Repository Manager) - 	        byadav1@my.westga.edu
 * Chijioke Amaefuna (Product Owner) - 	        ca00077@my.westga.edu
+
+Credits: 
+* Product Backlog authored by Brandon Drick and Bharti Yadav
+* Initial Mockups authored by Brandon Drick, Bharti Yadav, and Chijioke Amaefuna
+* ERD authored by Chijioke Amaefuna
