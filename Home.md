@@ -16,4 +16,5 @@ Credits:
 * Product Backlog by Brandon Drick and Bharti Yadav
 * Initial Mockups by Brandon Drick, Bharti Yadav, and Chijioke Amaefuna
 * RentMe DB Entity-Relationship-Diagram by Chijioke Amaefuna
+
 _All items peer-reviewed alongside the author as a team prior to submission_
